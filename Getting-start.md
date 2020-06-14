@@ -1,6 +1,6 @@
 # 初步使用步骤:
-在default authenticator 新建 user 'dh', 所属 group 'Monitor'
-部署 domainhealth.war 到 AdminServer。
+1. 在default authenticator 新建 user 'dh', 所属 group 'Monitor'
+2. 部署 domainhealth.war 到 AdminServer。
 (也可以部署到任何server 实例, 但需要先修改 war 文件里面 web.xml 的参数 dh_mode_central 为 false)
 
 * 无需其它配置,它收集JVMRuntime, ThreadPoolRuntime, EJB, Webapp, JMS destination (queue/topic) 等 Mbean 的数据保存到文件.
